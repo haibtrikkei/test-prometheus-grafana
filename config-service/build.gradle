@@ -23,6 +23,8 @@ ext {
 }
 
 dependencies {
+    // Source: https://mvnrepository.com/artifact/co.elastic.logging/logback-ecs-encoder
+    implementation("co.elastic.logging:logback-ecs-encoder:1.8.0")
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
     implementation 'org.springframework.cloud:spring-cloud-config-server'
     implementation 'org.springframework.boot:spring-boot-starter-actuator'
